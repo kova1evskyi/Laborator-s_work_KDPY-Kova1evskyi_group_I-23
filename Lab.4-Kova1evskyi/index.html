@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PulseFit — твій персональний фітнес-помічник">
+    <title>PulseFit — Твій рух. Твій результат.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">PULSE<span>FIT</span></a>
+
+        <nav class="navigation">
+            <a href="#features">Можливості</a>
+            <a href="#reviews">Відгуки</a>
+            <a href="#pricing">Тарифи</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+
+        <a href="#registration" class="nav-button">Почати зараз</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="tag">ТВІЙ ПЕРСОНАЛЬНИЙ ФІТНЕС-ПОМІЧНИК</span>
+                <h1>ТВІЙ РУХ.<br>ТВІЙ <span>РЕЗУЛЬТАТ.</span></h1>
+                <p>
+                    PulseFit допоможе створити корисні звички,
+                    відстежувати прогрес і досягати спортивних цілей.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="button button-primary">Обрати тариф</a>
+                    <a href="#features" class="button button-outline">Дізнатися більше</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="pulse-circle">
+                    <div class="pulse-inner">
+                        <span>FIT</span>
+                        <strong>100%</strong>
+                        <small>ТВІЙ ПРОГРЕС</small>
+                    </div>
+                </div>
+                <div class="floating-card">
+                    <span>🔥</span>
+                    <div>
+                        <strong>250 KCAL</strong>
+                        <small>Сьогодні спалено</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="section-heading">
+                <span class="tag">МОЖЛИВОСТІ</span>
+                <h2>СТАНЬ КРАЩОЮ <span>ВЕРСІЄЮ СЕБЕ</span></h2>
+                <p>Усе необхідне для комфортного та ефективного тренування.</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🏋️</div>
+                    <h3>Тренування</h3>
+                    <p>Підбирай вправи відповідно до свого рівня підготовки.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Статистика</h3>
+                    <p>Стеж за результатами та аналізуй власний прогрес.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Особисті цілі</h3>
+                    <p>Став цілі, виконуй плани та отримуй мотивацію.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reviews-section" id="reviews">
+            <div class="section-heading">
+                <span class="tag">ВІДГУКИ</span>
+                <h2>ЩО КАЖУТЬ <span>КОРИСТУВАЧІ?</span></h2>
+                <p>Враження людей, які вже користуються PulseFit.</p>
+            </div>
+
+            <div class="review-slider">
+                <button class="slider-button" id="reviewPrev" type="button" aria-label="Попередній відгук">❮</button>
+
+                <article class="review-card" aria-live="polite">
+                    <div class="stars" id="reviewRating">★★★★★</div>
+                    <p class="review-text" id="reviewText">Завантаження відгуків...</p>
+
+                    <div class="review-author">
+                        <img id="reviewAvatar" src="" alt="Аватар користувача">
+                        <div>
+                            <strong id="reviewAuthor">PulseFit</strong>
+                            <small id="reviewDate"></small>
+                        </div>
+                    </div>
+                </article>
+
+                <button class="slider-button" id="reviewNext" type="button" aria-label="Наступний відгук">❯</button>
+            </div>
+
+            <div class="review-dots" id="reviewDots"></div>
+        </section>
+
+        <section class="section" id="pricing">
+            <div class="section-heading">
+                <span class="tag">ТАРИФИ</span>
+                <h2>ОБЕРИ СВІЙ <span>РІВЕНЬ</span></h2>
+                <p>Підбери підписку відповідно до своїх потреб.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <article class="price-card">
+                    <h3>START</h3>
+                    <div class="price">0 ₴ <small>/ назавжди</small></div>
+                    <p>Базові можливості для початку.</p>
+                    <ul>
+                        <li>✓ Базові тренування</li>
+                        <li>✓ Відстеження активності</li>
+                        <li>✓ Особистий профіль</li>
+                    </ul>
+                    <a href="#registration" class="button button-outline">Обрати</a>
+                </article>
+
+                <article class="price-card featured">
+                    <span class="popular">ПОПУЛЯРНИЙ</span>
+                    <h3>PRO</h3>
+                    <div class="price">199 ₴ <small>/ місяць</small></div>
+                    <p>Більше можливостей для розвитку.</p>
+                    <ul>
+                        <li>✓ Усі можливості START</li>
+                        <li>✓ Персональні плани</li>
+                        <li>✓ Розширена статистика</li>
+                        <li>✓ Історія тренувань</li>
+                    </ul>
+                    <a href="#registration" class="button button-primary">Обрати</a>
+                </article>
+
+                <article class="price-card">
+                    <h3>ELITE</h3>
+                    <div class="price">349 ₴ <small>/ місяць</small></div>
+                    <p>Максимум можливостей PulseFit.</p>
+                    <ul>
+                        <li>✓ Усі можливості PRO</li>
+                        <li>✓ Розширені програми</li>
+                        <li>✓ Персональні рекомендації</li>
+                        <li>✓ Пріоритетна підтримка</li>
+                    </ul>
+                    <a href="#registration" class="button button-outline">Обрати</a>
+                </article>
+            </div>
+
+            <div class="calculator">
+                <h3>КАЛЬКУЛЯТОР <span>ПІДПИСКИ</span></h3>
+
+                <div class="calculator-fields">
+                    <label>
+                        Тарифний план
+                        <select id="planSelect">
+                            <option value="pro">PRO — 199 ₴/місяць</option>
+                            <option value="elite">ELITE — 349 ₴/місяць</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Період оплати
+                        <select id="billingSelect">
+                            <option value="month">Щомісячно</option>
+                            <option value="year">За рік — знижка 20%</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="calculation-result">
+                    <span>Вартість підписки:</span>
+                    <strong id="calculatedPrice">199 ₴ / місяць</strong>
+                    <small id="calculatedSaving">Оплата щомісяця</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="section campaign-section">
+            <span class="tag">ОБМЕЖЕНА ПРОПОЗИЦІЯ</span>
+            <h2>ОТРИМАЙ <span>ЗНИЖКУ 20%</span></h2>
+            <p>Оформи річну підписку та заощаджуй разом із PulseFit!</p>
+
+            <div class="countdown" id="countdown">
+                <div class="time-box">
+                    <strong id="days">00</strong>
+                    <span>ДНІВ</span>
+                </div>
+                <div class="time-box">
+                    <strong id="hours">00</strong>
+                    <span>ГОДИН</span>
+                </div>
+                <div class="time-box">
+                    <strong id="minutes">00</strong>
+                    <span>ХВИЛИН</span>
+                </div>
+                <div class="time-box">
+                    <strong id="seconds">00</strong>
+                    <span>СЕКУНД</span>
+                </div>
+            </div>
+
+            <p id="countdownMessage" class="countdown-message"></p>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="section-heading">
+                <span class="tag">FAQ</span>
+                <h2>ЧАСТІ <span>ЗАПИТАННЯ</span></h2>
+            </div>
+
+            <div class="faq-list">
+                <article class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Чи можна користуватися PulseFit безкоштовно?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Так! Тариф START надає доступ до базових можливостей застосунку без оплати.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Чи підійде застосунок новачкам?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Так. У PulseFit є тренування для різних рівнів фізичної підготовки.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Чим відрізняється місячна та річна підписка?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Річна підписка передбачає оплату за 12 місяців зі знижкою 20%.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Чи можна змінити тариф?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Так. Ви можете обрати інший тариф відповідно до власних потреб.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section registration-section" id="registration">
+            <div class="registration-box">
+                <span class="tag">ПОЧНИ СЬОГОДНІ</span>
+                <h2>ГОТОВИЙ ДО <span>ЗМІН?</span></h2>
+                <p>Залиш свою електронну пошту та приєднуйся до PulseFit.</p>
+
+                <form id="registrationForm" novalidate>
+                    <label for="registerEmail">Електронна пошта</label>
+                    <input type="email" id="registerEmail" placeholder="name@example.com" required>
+                    <small class="field-error" id="emailError"></small>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="termsCheck">
+                        <span>Погоджуюся з умовами використання та політикою конфіденційності.</span>
+                    </label>
+                    <small class="field-error" id="termsError"></small>
+
+                    <button type="submit" class="button button-primary">Зареєструватися</button>
+
+                    <p id="formMessage" class="form-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="logo">PULSE<span>FIT</span></a>
+        <p>© 2026 PulseFit. Усі права захищені.</p>
+        <a href="#top">На початок ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
