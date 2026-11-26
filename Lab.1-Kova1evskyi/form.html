@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма користувача</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="site">
+<header>
+  <h1>Форма користувача</h1>
+  
+<nav>
+  <a href="index.html">Головна</a>
+  <a href="table.html">Таблична верстка</a>
+  <a href="float.html">Float-верстка</a>
+  <a href="inline.html">Inline-block верстка</a>
+  <a href="image.html">Зображення</a>
+  <a href="form.html">Форма</a>
+</nav>
+
+</header>
+<main>
+<h2>Анкета користувача</h2>
+<form action="#" method="get">
+  <div class="field">
+    <label for="user_name">Прізвище, ім'я, по батькові *</label>
+    <input type="text" id="user_name" name="user_name" required>
+  </div>
+  <div class="field">
+    <label for="user_email">E-mail</label>
+    <input type="email" id="user_email" name="user_email">
+  </div>
+  <div class="field">
+    <label for="user_birthdate">Дата народження *</label>
+    <input type="date" id="user_birthdate" name="user_birthdate" required>
+  </div>
+  <fieldset class="field">
+    <legend>Стать *</legend>
+    <label class="choice"><input type="radio" name="user_sex" value="Чоловіча" required> Чоловіча</label>
+    <label class="choice"><input type="radio" name="user_sex" value="Жіноча" required> Жіноча</label>
+  </fieldset>
+  <button class="button" type="submit">Надіслати</button>
+  <button class="button" type="reset" style="background:#606770">Очистити</button>
+</form>
+<p><small>* — обов'язкові поля. Форма демонстраційна: без серверної частини дані не зберігаються.</small></p>
+</main>
+<footer><small>Лабораторна робота з HTML та CSS · Варіант 03, 13</small></footer>
+</div>
+</body>
+</html>
